@@ -33,3 +33,4 @@
 | **Descripció del problema** | Els sistemes de reg actuals funcionen per horaris fixos sense tenir en compte la humitat real del sòl ni les previsions de pluja, generant un malbaratament d'aigua potable. |
 | **Afectats / Col·lectius** | Servei de manteniment urbà, ajuntament i ciutadania. |
 | **Justificació / Impacte** | Estalviarà milers de litres d'aigua a l'any, optimitzarà el feina de manteniment i millorarà la salut de la vegetació urbana durant períodes de sequera. |
+<img width="649" height="442" alt="{FA1AE7A0-9FE1-4402-B315-2CA532692991}" src="https://github.com/user-attachments/assets/535014bb-58fd-4c29-bd67-a0a3414c90d2" />
